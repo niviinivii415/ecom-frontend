@@ -383,7 +383,7 @@ export default function Landing() {
       if (String(custom).startsWith('http')) return custom;
       return `https://www.instagram.com/${String(custom).replace('@', '')}`;
     }
-    return 'https://www.instagram.com/mugilan_o7';
+    return 'https://www.instagram.com/vwalah_';
   };
 
   const handleSocialClick = async (platform) => {
